@@ -1,13 +1,10 @@
+## Useful pages
+
 Cobalt API
 ---
-* List
-* Of
-* Useful
-* Pages  
+* [Home](https://github.com/ebernerd/Cobalt/wiki)
   
 Cobalt-UI
 ---
-* [Panel Object](https://github.com/ebernerd/Cobalt/wiki/Panel-Object-(Cobalt-UI))
-* Of
-* Useful
-* Pages  
+* [Home](https://github.com/ebernerd/Cobalt/wiki/Cobalt-UI)
+* [Panel Object](https://github.com/ebernerd/Cobalt/wiki/Panel-Object-(Cobalt-UI)) 
