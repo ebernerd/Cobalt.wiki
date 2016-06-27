@@ -1,5 +1,5 @@
 # Graphics
-`cobalt.graphics` is a section of Cobalt that acts as a wrapper for a lot of `term` functions that draw to the screen. Some functions are just aliases.
+`cobalt.graphics` is a section of Cobalt that acts as a wrapper for a lot of `term` functions that draw to the screen. Some functions are just aliases, while others do new things.
 
 # List of Functions
 * `cobalt.graphics.print( text, x, y, colour )` - *prints `text` at `x`,`y`, with the optional `colour`*
