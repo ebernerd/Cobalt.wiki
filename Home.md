@@ -32,6 +32,10 @@ end
 function cobalt.keyreleased( keycode, key )
 
 end
+
+function cobalt.textinput( t )
+
+end
 ```
 
 After all your code is ready, you can validate it by trying to run it. If no errors pop up, your code is at least ready to run!
