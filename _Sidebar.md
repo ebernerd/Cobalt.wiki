@@ -1,5 +1,3 @@
-## Useful pages
-
 Cobalt API
 ---
 * [Home](https://github.com/ebernerd/Cobalt/wiki)
