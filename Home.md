@@ -6,3 +6,39 @@ To get started, you must include the Cobalt wrapper into your file. You can do t
 ```lua
 cobalt = dofile( "path/to/cobalt" )
 ```
+You then need to include all of the callbacks:
+```lua
+
+function cobalt.update( dt )
+
+end
+
+function cobalt.draw()
+
+end
+
+function cobalt.mousepressed( x, y, button )
+
+end
+
+function cobalt.mousereleased( x, y, button )
+
+end
+
+function cobalt.keypressed( keycode, key )
+
+end
+
+function cobalt.keyreleased( keycode, key )
+
+end
+```
+
+After all your code is ready, you can validate it by trying to run it. If no errors pop up, your code is at least ready to run!
+
+To initialize your program, make sure you include this snippet on the last line of your program:
+```lua
+cobalt.initLoop()
+```
+
+This starts the callback wrapper for Cobalt to work. You can learn how it works [here]().
