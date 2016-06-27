@@ -17,6 +17,50 @@ To start your Cobalt-UI project, you must create a rooted object.
 
 Once you have a rooted object, you can then use `<obj>:add( type, data )` to add children to the object `<obj>`.
 
+# Adding the Callbacks
+Since Cobalt is callback based, we're going to need to insert Cobalt-UI's callbacks into your main project.
+```lua
+cobalt = dofile( 'cobalt' )
+cobalt.ui = dofile( 'cobalt-ui/init.lua' )
+
+--your code
+
+function cobalt.update( dt )
+   --your code
+   cobalt.ui.update( dt )
+end
+
+function cobalt.draw()
+   --your code
+   cobalt.ui.draw( )
+end
+
+function cobalt.mousepressed( x, y, button )
+   --your code
+   cobalt.ui.mousepressed( x, y, button )
+end
+
+function cobalt.mousereleased( x, y, button )
+   --your code
+   cobalt.ui.mousereleased( x, y, button )
+end
+
+function cobalt.keypressed( keycode, key )
+   --your code
+   cobalt.ui.keypressed( keycode, key )
+end
+
+function cobalt.keyreleased( keycode, key )
+   --your code
+   cobalt.ui.keyreleased( keycode, key )
+end
+
+function cobalt.textinput( t )
+   --your code
+   cobalt.ui.textinput( t )
+end
+```
+
 # Example
 This example will output a simple button that changes colour when you press it.
 ```lua
