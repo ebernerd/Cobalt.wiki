@@ -26,7 +26,7 @@ Button = Panel:add( "button", {
 Button.onclick = function()
    Button.backColour = 2 ^ math.random( 1, 15 )
 end
-Button:centerInParent()
+Button:centerInParent( true, true )
 
 
 
