@@ -7,7 +7,7 @@ Cobalt API
   
 Cobalt-UI
 ---
-* List
+* [Panel Object](https://github.com/ebernerd/Cobalt/wiki/Panel-Object-(Cobalt-UI))
 * Of
 * Useful
 * Pages  
