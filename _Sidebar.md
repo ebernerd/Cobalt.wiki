@@ -3,6 +3,7 @@
 Cobalt API
 ---
 * [Home](https://github.com/ebernerd/Cobalt/wiki)
+* [Cobalt Properties](https://github.com/ebernerd/Cobalt/wiki/Cobalt-Properties)
 * [cobalt.initLoop()](https://github.com/ebernerd/Cobalt/wiki/cobalt.initLoop())
   
 Cobalt-UI
