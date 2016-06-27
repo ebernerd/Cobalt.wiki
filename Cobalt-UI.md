@@ -47,3 +47,7 @@ function cobalt.mousereleased( x, y, button )
 end
 
 cobalt.initLoop()
+```
+
+Result:
+![result](http://i.imgur.com/PGFbgQ9.gif)
