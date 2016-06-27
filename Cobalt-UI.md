@@ -11,3 +11,39 @@ cobalt = dofile( "cobalt" ) --require cobalt's main lib
 cobalt.ui = dofile( "cobalt-ui/init.lua" ) --initialize cobalt-ui
 ```
 *Note: you do not have to refer to it as cobalt.ui. For the sake of continuity, all Cobalt-UI functions written in the wiki have the library loaded as `cobalt.ui`*
+
+# Example
+---
+This example will output a simple button that changes colour when you press it.
+```lua
+cobalt = dofile( "cobalt" )
+cobalt.ui = dofile( "cobalt-ui/init.lua" )
+
+Panel = cobalt.ui.new( { w = cobalt.window.getWidth(), h = cobalt.window.getHeight(), backColour = colours.white } )
+Button = Panel:add( "button", {
+   backColour = 2 ^ math.random( 1, 15 ) --skip a white background
+})
+Button.onclick = function()
+   Button.backColour = 2 ^ math.random( 1, 15 )
+end
+Button:centerInParent()
+
+
+
+function cobalt.update( dt )
+   cobalt.ui.update( dt )
+end
+
+function cobalt.draw()
+   cobalt.ui.draw()
+end
+
+function cobalt.mousepressed( x, y, button )
+   cobalt.ui.mousepressed( x, y, button )
+end
+
+function cobalt.mousereleased( x, y, button )
+   cobalt.ui.mousereleased( x, y, button )
+end
+
+cobalt.initLoop()
