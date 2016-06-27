@@ -41,4 +41,4 @@ To initialize your program, make sure you include this snippet on the last line 
 cobalt.initLoop()
 ```
 
-This starts the callback wrapper for Cobalt to work. You can learn how it works [here]().
+This starts the callback wrapper for Cobalt to work. You can learn how it works [here](https://github.com/ebernerd/Cobalt/wiki/cobalt.initLoop()).
