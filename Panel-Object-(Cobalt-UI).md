@@ -20,7 +20,7 @@ When `cobalt.ui.new()` is called, a new Panel Object is created, and is added to
 
 # Example
 ```lua
-cobalt = dofile( "cobalt" )
+local cobalt = dofile( "cobalt" )
 cobalt.ui = dofile( "cobalt-ui/init.lua" )
 
 Panel1 = cobalt.ui.new( { w = 30, h = 15, backColour = colours.white } )
