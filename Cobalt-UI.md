@@ -5,7 +5,7 @@ Cobalt-UI (internally referred to as "cui") is a UI lib written for Cobalt that 
 To install Cobalt-UI, you must first get the `cobalt-ui` folder and place it in your ComputerCraft project. Then, write these lines of code:
 
 ```lua
-cobalt = dofile( "cobalt" ) --require cobalt's main lib
+local cobalt = dofile( "cobalt" ) --require cobalt's main lib
 cobalt.ui = dofile( "cobalt-ui/init.lua" ) --initialize cobalt-ui
 ```
 *Note: you do not have to refer to it as cobalt.ui. For the sake of continuity, all Cobalt-UI functions written in the wiki have the library loaded as `cobalt.ui`*
@@ -20,7 +20,7 @@ Once you have a rooted object, you can then use `<obj>:add( type, data )` to add
 # Adding the Callbacks
 Since Cobalt is callback based, we're going to need to insert Cobalt-UI's callbacks into your main project.
 ```lua
-cobalt = dofile( 'cobalt' )
+local cobalt = dofile( 'cobalt' )
 cobalt.ui = dofile( 'cobalt-ui/init.lua' )
 
 --your code
