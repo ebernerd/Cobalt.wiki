@@ -64,7 +64,7 @@ end
 # Example
 This example will output a simple button that changes colour when you press it.
 ```lua
-cobalt = dofile( "cobalt" )
+local cobalt = dofile( "cobalt" )
 cobalt.ui = dofile( "cobalt-ui/init.lua" )
 
 Panel = cobalt.ui.new( { w = cobalt.window.getWidth(), h = cobalt.window.getHeight(), backColour = colours.white } )
