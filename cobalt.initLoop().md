@@ -39,4 +39,7 @@ function cobalt.initLoop()
 
 	end
 end
-```
+```  
+
+#cobalt.initOnce()
+`cobalt.initOnce()` is a function you can run to see if you only want the loop to update once, draw once, and exit.
