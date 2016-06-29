@@ -74,7 +74,7 @@ Button = Panel:add( "button", {
 Button.onclick = function()
    Button.backColour = 2 ^ math.random( 1, 15 )
 end
-Button:centerInParent( true, true )
+Button:centerInParent( true, true ) --NOW DEPRECIATED--
 
 
 
@@ -99,3 +99,4 @@ cobalt.initLoop()
 
 Result:
 ![result](http://i.imgur.com/PGFbgQ9.gif)
+####NOTE: *this was programmed when `:centerInParent()` was supported. An updated example will be added shortly.*
