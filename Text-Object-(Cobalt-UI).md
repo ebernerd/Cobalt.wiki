@@ -1,0 +1,35 @@
+# Text Object
+The text object is what displays text on the screen. It wraps to the width of its parent, or its margins. You can use the `wrap` attribute to tell the object how it should align (`left`, `center`, or `right`).  
+
+To add a text object to an object (i.e., `Panel`), you use the function `Panel:add( "text", {} )`, where `{}` is your data table.
+
+# Attributes
+* `x`
+* `y`
+* `text`
+* `foreColour`
+* `backColour`
+* `wrap`
+* `marginleft`
+* `marginright`
+
+# Methods
+* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
+* `:resize()` - though called internally, this function adjusts the margins and sizes based on the parent's size
+
+# Example
+```lua
+local cobalt = dofile( "cobalt" )
+cobalt.ui = dofile( "cobalt-ui/init.lua" )
+
+local Panel = cobalt.ui.new({ w = "50%", marginleft="25%", h = "50%", margintop = "25%" })
+local Text = Panel:add( "text", { text="I'm a text object!", wrap="center", margintop="50%" } )
+
+function cobalt.draw()
+  cobalt.ui.draw()
+end
+
+cobalt.initLoop()
+```
+Result:
+![result](http://i.imgur.com/7otmSBU.png)
