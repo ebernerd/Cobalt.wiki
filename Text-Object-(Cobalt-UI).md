@@ -4,14 +4,14 @@ The text object is what displays text on the screen. It wraps to the width of it
 To add a text object to an object (i.e., `Panel`), you use the function `Panel:add( "text", {} )`, where `{}` is your data table.
 
 # Attributes
-* `x`
-* `y`
-* `text`
-* `foreColour`
-* `backColour`
-* `wrap`
-* `marginleft`
-* `marginright`
+* `x` - x position relative to the parent
+* `y` - y position relative to the parent
+* `text` - text to display
+* `foreColour` - colour that the text should display
+* `backColour` - colour that the text should display in front of (i.e., a highlight)
+* `wrap` - determines how the the text should wrap (`left`, `right`, or `center`)
+* `marginleft` - the left margin, relative to the parent
+* `margintop` - the top margin, relative to the parent
 
 # Methods
 * `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
