@@ -19,6 +19,8 @@ When `cobalt.ui.new()` is called, a new Panel Object is created, and is added to
 * `:add( type, data )` - adds a new child object to the panel. `type` must be a string containing the child object type (e.g., `"text"` or `"input"`). `data` is a table containing all data that controls the child object
 * `:bringToFront()` - sends identified panel to the front of the draw order of containing object (either `cui.roots` or object's parent's children table), *This function is called internally and should not need to be called manually*
 * `:sendToBack()` - sends identified panel to the back of the draw order of containing object (either `cui.roots` or object's parent's children table)  *This function is called internally and should not need to be called manually*
+* `:resize( w, h )` - tells the panel to resize. Using `Panel.w` or `Panel.h` to resize may cause unexpected results.
+* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
 
 # Example
 ```lua
