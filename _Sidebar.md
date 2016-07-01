@@ -11,4 +11,5 @@ Modules
 Cobalt-UI
 ---
 * [Home](https://github.com/ebernerd/Cobalt/wiki/Cobalt-UI)
-* [Panel Object](https://github.com/ebernerd/Cobalt/wiki/Panel-Object-(Cobalt-UI)) 
+* [Panel](https://github.com/ebernerd/Cobalt/wiki/Panel-Object-(Cobalt-UI))
+* [Text](https://github.com/ebernerd/Cobalt/wiki/Text-Object-(Cobalt-UI))
