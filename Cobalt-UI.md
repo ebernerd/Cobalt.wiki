@@ -67,36 +67,27 @@ This example will output a simple button that changes colour when you press it.
 local cobalt = dofile( "cobalt" )
 cobalt.ui = dofile( "cobalt-ui/init.lua" )
 
-Panel = cobalt.ui.new( { w = cobalt.window.getWidth(), h = cobalt.window.getHeight(), backColour = colours.white } )
-Button = Panel:add( "button", {
-   backColour = 2 ^ math.random( 1, 15 ) --skip a white background
-})
+local Panel = cobalt.ui.new({ w = "50%", marginleft="25%", h = "50%", margintop = "25%" })
+local Button = Panel:add("button", { wrap="center", y = 4})
 Button.onclick = function()
-   Button.backColour = 2 ^ math.random( 1, 15 )
-end
-Button:centerInParent( true, true ) --NOW DEPRECIATED--
-
-
-
-function cobalt.update( dt )
-   cobalt.ui.update( dt )
+	Button.backColour = 2 ^ math.random( 1, 15 )
 end
 
 function cobalt.draw()
-   cobalt.ui.draw()
+  cobalt.ui.draw()
 end
 
 function cobalt.mousepressed( x, y, button )
-   cobalt.ui.mousepressed( x, y, button )
+	cobalt.ui.mousepressed( x, y, button )
 end
 
 function cobalt.mousereleased( x, y, button )
-   cobalt.ui.mousereleased( x, y, button )
+	cobalt.ui.mousereleased( x, y, button )
 end
 
 cobalt.initLoop()
+
 ```
 
 Result:
-![result](http://i.imgur.com/PGFbgQ9.gif)
-####NOTE: *this was programmed when `:centerInParent()` was supported. An updated example will be added shortly.*
+![result](http://i.imgur.com/BcYWAWv.gif)
