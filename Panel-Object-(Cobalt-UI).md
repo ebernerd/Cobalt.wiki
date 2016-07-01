@@ -12,9 +12,7 @@ When `cobalt.ui.new()` is called, a new Panel Object is created, and is added to
 * `state` - *determines during which `cobalt.state` the object can draw.*
 * `alwaysfocus` - *determines if the panel should always be on the top of the drawing order*
 * `marginleft` - *determines how far from the `x` value the object should be*
-* `marginright` - *pretty useless right now*
 * `margintop` - *determines how far from the `y` value the object should be*
-* `marginbottom` - *pretty useless right now*
 * `wrap` - *alignment settings. Possible values are `left` (default), `center`, and `right`*
 
 # Methods
@@ -27,15 +25,14 @@ When `cobalt.ui.new()` is called, a new Panel Object is created, and is added to
 local cobalt = dofile( "cobalt" )
 cobalt.ui = dofile( "cobalt-ui/init.lua" )
 
-Panel1 = cobalt.ui.new( { w = 30, h = 15, backColour = colours.white } )
-Panel2 = Panel1:add( "panel", { backColour = colours.blue } )
-Panel2:centerInParent( true, true ) --NOW DEPRECIATED--
-function cobalt.draw() 
-    cobalt.ui.draw()
+local Panel = cobalt.ui.new({ w = "50%", marginleft="25%", h = "50%", margintop = "25%" })
+local Panel2 = Panel:add( "panel",{ w = "50%", marginleft="25%", h = "60%", margintop = "25%", backColour = colours.blue })
+
+function cobalt.draw()
+  cobalt.ui.draw()
 end
 
 cobalt.initLoop()
 ```
 Result:
-![result](http://i.imgur.com/235Z4SD.png)
-####Note: *this was programmed when `:centerInParent()` was still supported. An updated example will be provided soon.
+![result](http://i.imgur.com/ckglA60.png)
