@@ -22,7 +22,7 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 # Methods
 * `:resize( w )` - tells the button to resize. Using `Input.w` to resize may cause unexpected results.
 * `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
-* `.onenter()` - user defined function that fires when the "enter" key is pressed, signaling the submission of the text input
+* `.oncomplete()` - user defined function that fires when the "enter" key is pressed, signaling the submission of the text input
 
 # Example
 ```lua
