@@ -1,4 +1,4 @@
-# Input
+# Input Object
 The input object is for accepting user text input. They are single line, and as of version 1.0, cannot have the cursor moved from left to right using arrow keys. Multiline inputs (most likely called "Textareas") and cursor-movement set to be added to another version.
 
 This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mousereleased( x, y, button )`, as well as `cobalt.keypressed( keycode, key )`, `cobalt.keyreleased( keycode, key )`, and `cobalt.textinput( t )` to be defined, with Cobalt UI's callbacks inserted. For cursor flashing, `cobalt.update( dt )` is required as well.
