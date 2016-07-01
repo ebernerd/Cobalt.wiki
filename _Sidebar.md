@@ -1,12 +1,12 @@
-### Cobalt API
+# Cobalt API
 * [Home](https://github.com/ebernerd/Cobalt/wiki)
 * [Cobalt Properties](https://github.com/ebernerd/Cobalt/wiki/Cobalt-Properties)
 * [cobalt.initLoop()](https://github.com/ebernerd/Cobalt/wiki/cobalt.initLoop())
 
-### Modules
+# Modules
 * [Graphics](https://github.com/ebernerd/Cobalt/wiki/cobalt.graphics)
   
-### Cobalt-UI
+# Cobalt-UI
 * [Home](https://github.com/ebernerd/Cobalt/wiki/Cobalt-UI)  
 
 #### Objects
@@ -17,5 +17,5 @@
 * [Checkbox](https://github.com/ebernerd/Cobalt/wiki/Checkbox-Object-(Cobalt-UI))
 * [Input](https://github.com/ebernerd/Cobalt/wiki/Input-Object-(Cobalt-UI))  
 
-##### **Other Topics**
+##### Other Topics
 * [External Styling](https://github.com/ebernerd/Cobalt/wiki/Using-External-Styling-(Cobalt-UI))
