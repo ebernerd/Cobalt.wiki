@@ -10,8 +10,10 @@ Modules
   
 Cobalt-UI
 ---
-* [Home](https://github.com/ebernerd/Cobalt/wiki/Cobalt-UI)
+* [Home](https://github.com/ebernerd/Cobalt/wiki/Cobalt-UI)  
+
 * [Panel](https://github.com/ebernerd/Cobalt/wiki/Panel-Object-(Cobalt-UI))
 * [Text](https://github.com/ebernerd/Cobalt/wiki/Text-Object-(Cobalt-UI))
 * [Button](https://github.com/ebernerd/Cobalt/wiki/Button-Object-(Cobalt-UI))
 * [Radio](https://github.com/ebernerd/Cobalt/wiki/Radio-Object-(Cobalt-UI))
+* [Checkbox](https://github.com/ebernerd/Cobalt/wiki/Checkbox-Object-(Cobalt-UI))
