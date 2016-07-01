@@ -1,5 +1,7 @@
 # Button Object
-The button object is, well... a button. It can have varying widths and heights (which can be percentages, i.e. `50%`) and actions.
+The button object is, well... a button. It can have varying widths and heights (which can be percentages, i.e. `50%`) and actions.  
+
+This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mousereleased( x, y, button )` to be defined, with Cobalt UI's callbacks inserted.
 
 # Attributes
 * `x` - the x position, relative to the parent
