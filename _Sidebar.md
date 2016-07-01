@@ -6,6 +6,7 @@
 # Modules
 * [Graphics](https://github.com/ebernerd/Cobalt/wiki/cobalt.graphics)
 * [Window](https://github.com/ebernerd/Cobalt/wiki/cobalt.window)
+* [Keyboard](https://github.com/ebernerd/Cobalt/wiki/cobalt.keyboard)
   
 # Cobalt-UI
 * [Home](https://github.com/ebernerd/Cobalt/wiki/Cobalt-UI)  
