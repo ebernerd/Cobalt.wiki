@@ -18,6 +18,7 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 * `marginleft` - the left margin, relative to the parent
 * `marginright` - the right margin, relative to the parent
 * `maxlength` - the maximum string length for the input (defaults to -1, meaning no maximum length)
+* `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
 * `:resize( w )` - tells the button to resize. Using `Input.w` to resize may cause unexpected results.
