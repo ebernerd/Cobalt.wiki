@@ -16,6 +16,7 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 * `marginleft` - the left margin, relative to the parent
 * `marginright` - the right margin, relative to the parent
 * `selected` - tells the object if it should be selected or not (used for creating default options)
+* `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
 * `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
