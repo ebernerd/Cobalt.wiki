@@ -14,6 +14,7 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 * `marginleft` - the left margin, relative to the parent
 * `margintop` - the top margin, relative to the parent
 * `wrap` - tells the object how to wrap (`left`, `center`) *Note - as of Cobalt v1.0, this only works on the x axis)
+* `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
 * `:resize( w, h )` - tells the button to resize. Using `Button.w` or `Button.h` to resize may cause unexpected results.
