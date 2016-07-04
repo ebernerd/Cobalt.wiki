@@ -14,6 +14,7 @@ When `cobalt.ui.new()` is called, a new Panel Object is created, and is added to
 * `marginleft` - determines how far from the `x` value the object should be
 * `margintop` - determines how far from the `y` value the object should be
 * `wrap` - alignment settings. Possible values are `left` (default), `center`, and `right`
+* `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. If the Panel is a root, it's default is `_ALL`, meaning it will draw in any state. If the Panel is a child, it's default is its parent's `state`.
 
 # Methods
 * `:add( type, data )` - adds a new child object to the panel. `type` must be a string containing the child object type (e.g., `"text"` or `"input"`). `data` is a table containing all data that controls the child object
