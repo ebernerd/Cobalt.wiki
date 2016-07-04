@@ -12,6 +12,7 @@ To add a text object to an object (i.e., `Panel`), you use the function `Panel:a
 * `wrap` - determines how the the text should wrap (`left`, `right`, or `center`)
 * `marginleft` - the left margin, relative to the parent
 * `margintop` - the top margin, relative to the parent
+* `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
 * `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
