@@ -19,7 +19,7 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 * `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
-* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
+* `:setMargins( top, left )` - sets the margins
 * `:resize()` - though called internally, this function adjusts the margins and sizes based on the parent's size
 
 # Example
