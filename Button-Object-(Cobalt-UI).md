@@ -18,7 +18,7 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 
 # Methods
 * `:resize( w, h )` - tells the button to resize. Using `Button.w` or `Button.h` to resize may cause unexpected results.
-* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
+* `:setMargins( top, left )` - sets the margins
 * `.onclick()` - defined by the user to tell the object what to do when it is clicked.
 
 # Example
