@@ -5,6 +5,8 @@ The function `cobalt.initLoop()` (also known as `cobalt.init()`) starts the call
 
 The internal code wraps ComputerCraft's event based system into a callback based one. It does so like this:
 ```lua
+
+--As of version 1.1_0
 function cobalt.initLoop()
 	while cobalt._mainloop do
 
