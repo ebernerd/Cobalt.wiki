@@ -84,4 +84,4 @@ end
 cobalt.initLoop()
 ```
 Result:  
-![result](http://i.imgur.com/2g4CTRC.gif)
+![result](http://i.imgur.com/w3NdRAI.gif)
