@@ -18,6 +18,7 @@
 * [Radio](https://github.com/ebernerd/Cobalt/wiki/Radio-Object-(Cobalt-UI))
 * [Checkbox](https://github.com/ebernerd/Cobalt/wiki/Checkbox-Object-(Cobalt-UI))
 * [Input](https://github.com/ebernerd/Cobalt/wiki/Input-Object-(Cobalt-UI))  
+* [Textarea](https://github.com/ebernerd/Cobalt/wiki/Textarea-Object-(Cobalt-UI))
 
 ##### Other Topics
 * [External Styling](https://github.com/ebernerd/Cobalt/wiki/Using-External-Styling-(Cobalt-UI))
