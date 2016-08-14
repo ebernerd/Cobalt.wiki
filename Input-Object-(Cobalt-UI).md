@@ -21,8 +21,8 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 * `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
-* `:resize( w )` - tells the button to resize. Using `Input.w` to resize may cause unexpected results.
-* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
+* `:resize( w )` - tells the input to resize. Using `Input.w` to resize may cause unexpected results.
+* `:setMargins( top, left )` - sets the margins
 * `.oncomplete()` - user defined function that fires when the "enter" key is pressed, signaling the submission of the text input
 
 # Example
