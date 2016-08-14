@@ -21,7 +21,7 @@ When `cobalt.ui.new()` is called, a new Panel Object is created, and is added to
 * `:bringToFront()` - sends identified panel to the front of the draw order of containing object (either `cui.roots` or object's parent's children table), *This function is called internally and should not need to be called manually*
 * `:sendToBack()` - sends identified panel to the back of the draw order of containing object (either `cui.roots` or object's parent's children table)  *This function is called internally and should not need to be called manually*
 * `:resize( w, h )` - tells the panel to resize. Using `Panel.w` or `Panel.h` to resize may cause unexpected results.
-* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
+* `:setMargins( top, left )` - sets the margins 
 * `:getCheckResults( group )` - returns a table of all the checkbox results in `group`. Pass `_ALL` as the group argument if you want all checked checkboxes in the panel
 * `:getRadioResults( group )` - returns a table of all the radio results in `group`. Pass `_ALL` as the group argument if you want all checked radios in the panel
 
