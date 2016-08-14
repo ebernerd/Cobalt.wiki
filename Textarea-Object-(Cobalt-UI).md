@@ -20,8 +20,8 @@ This object requires `cobalt.mousepressed( x, y, button )` and `cobalt.mouserele
 * `state` - determines if the object should draw, depending on `cobalt.state`. Useful for multi-screen apps. Default is its parent's `state`.
 
 # Methods
-* `:resize( w )` - tells the button to resize. Using `Input.w` to resize may cause unexpected results.
-* `:setMargins( top, right, bottom, left )` - sets the margins (as of Cobalt v1.0, right and bottom margins do not affect anything)
+* `:resize( w, h )` - tells the textarea to resize. Using `Textarea.w` to resize may cause unexpected results.
+* `:setMargins( top, left )` - sets the margins
 * `:setText( line, text )` - sets `line` to `text`.
 * `:appendText( line, text)` - adds `text` to the end of `line`
 * `:getText( format )` - returns the textarea's text in a format. Default is `string` (which can also be passed as `str` or `s`), where it concatenates all of the lines with `\n` characters. `table` (which can also be passed as `tbl` or `t`) returns a table.
