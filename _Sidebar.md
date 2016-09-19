@@ -23,3 +23,4 @@
 ##### Other Topics
 * [External Styling](https://github.com/ebernerd/Cobalt/wiki/Using-External-Styling-(Cobalt-UI))
 * [Error Handling](https://github.com/ebernerd/Cobalt/wiki/Error-Handling)
+* [Upcoming Versions](https://github.com/ebernerd/Cobalt/wiki/Upcoming-Versions)
