@@ -1,3 +1,1 @@
-Current Cobalt Version: `1.1_3`  
-Next Cobalt Version: `1.2`  
-*Programmed by Eric Bernard, of CompuTech*
+This project has been retired. Please view [Cobalt 2](https://github.com/ebernerd/cobalt-2).
